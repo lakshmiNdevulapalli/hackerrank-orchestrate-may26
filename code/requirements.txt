@@ -1,0 +1,6 @@
+openai==2.33.0
+faiss-cpu==1.13.2
+pandas==3.0.2
+numpy==2.4.4
+python-dotenv==1.2.2
+PyYAML==6.0.3
